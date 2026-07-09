@@ -1,0 +1,14 @@
+{
+  "name": "camila-skills",
+  "owner": {
+    "name": "Camila Martinez Arias",
+    "email": "camilamartinezarias@outlook.com"
+  },
+  "plugins": [
+    {
+      "name": "email-marketing",
+      "source": "./",
+      "description": "Comprehensive email marketing expert skill: strategy, deliverability, list building, segmentation, automation, copywriting, analytics, and ESP selection."
+    }
+  ]
+}
